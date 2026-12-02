@@ -1,1 +1,130 @@
-import zlib,base64;exec(zlib.decompress(base64.b64decode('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')))
+import json,os,sys,urllib.request as u
+E=os.environ.get("MAKEFUN_ENV_URL") or sys.exit("no env")
+F="abcdefgh"
+N=[F[(i%4)*2+(i//4&1)]+str(i//4+1) for i in range(32)]
+MP="ENJNFFFEGKKKJMMILPPPQTTPUVVVFFFE"
+KP="@FICFLICFLOILROIIORLIOLFCILFCIF@"
+FA=0x0101010101010101;FH=0x8080808080808080;DA=0xAA55AA55AA55AA55
+DM=((7,~FA),(9,~FH),(-7,~FH),(-9,~FA))
+B2I=[-1]*64
+for i in range(32):
+ r=i//4;c=(i%4)*2+(r&1);B2I[r*8+c]=i
+P=[0,0,0,0];Q=0;U=[];TT={};NC=0;BD=20000
+MT=0;PS=0;NP=0;B=0
+class AB(Exception):pass
+def post(p,y):
+ q=u.Request(E+p,data=json.dumps(y).encode())
+ with u.urlopen(q) as r:return json.load(r)
+def sh(x,d):return x<<d if d>0 else x>>-d
+def pv(p,i):return ord((KP if p%2==0 else MP)[i if p<3 else 31-i])-70
+def parse(t):
+ global P,Q,MT,PS,NP
+ a,b,c=t.split();P=[0,0,0,0];MT=0;PS=0;NP=0
+ for i,ch in enumerate(a):
+  p="bBwW".find(ch)+1
+  if p:
+   P[p-1]|=1<<(i*2+(i//4&1));NP+=1
+   sg=2*(p<3)-1;MT+=sg*(100+75*(p%2==0));PS+=sg*pv(p,i)
+ s=0 if b=='b' else 1;Q=int(c);return s
+def jm(p,em,ek,ey,pa,cap,out,kg,s,fb,pc):
+ f=False
+ ds=DM if kg else (DM[:2] if s==0 else DM[2:])
+ for d,mk in ds:
+  mid=sh(p&mk,d)&(em|ek);land=sh(mid&mk,d)&ey if mid else 0
+  if not land:continue
+  f=True;li=land.bit_length()-1;pa.append(B2I[li])
+  if (not kg) and (land&(255<<56*(1-s))):out.append((tuple(pa),cap|mid,True,fb,land,pc))
+  else:jm(land,em&~mid,ek&~mid,(ey|p|mid)&~land,pa,cap|mid,out,kg,s,fb,pc)
+  pa.pop()
+ if not f and cap:out.append((tuple(pa),cap,False,fb,p,pc))
+def gen(x,s):
+ men=P[2*s];kg=P[2*s+1];em=P[2-2*s];ek=P[3-2*s]
+ ey=~(men|kg|em|ek)&DA
+ out=[];pcs=men|kg;jp=0
+ for d,mk in DM:
+  md=sh(pcs&mk,d)&(em|ek);ld=sh(md&mk,d)&ey;jp|=sh(ld,-2*d)&pcs
+ while jp:
+  p=jp&-jp;jp^=p;k=bool(p&kg)
+  jm(p,em,ek,ey,[B2I[p.bit_length()-1]],0,out,k,s,p,2*s+1+k)
+ if out:return out
+ for j,(d,mk) in enumerate(DM):
+  pc2=men|kg if (j<2)==(s==0) else kg
+  ds=sh(pc2&mk,d)&ey
+  if x and ds:return None
+  while ds and not x:
+   t=ds&-ds;ds^=t;f=sh(t,-d);mn=bool(f&men)
+   out.append(((B2I[f.bit_length()-1],B2I[t.bit_length()-1]),0,mn and bool(t&(255<<56*(1-s))),f,t,2*s+2-mn))
+ return out if x==0 else []
+def mk(m):
+ global Q,MT,PS,NP
+ pa,cap,cr,fb,tb,pc=m
+ U.append((P[:],Q,MT,PS,NP))
+ P[pc-1]^=fb;e0=2*(pc<3);c=cap
+ while c:
+  cb=c&-c;c^=cb;ci=cb.bit_length()-1
+  vp=e0+1+((P[e0+1]>>ci)&1);P[vp-1]^=cb
+  sg=2*(vp>2)-1;MT+=sg*(100+75*(vp%2==0));PS+=sg*pv(vp,B2I[ci])
+ npc=pc+1 if cr else pc;P[npc-1]|=tb
+ d=pv(npc,pa[-1])-pv(pc,pa[0]);PS+=d*(2*(pc<3)-1)
+ MT+=cr*75*(2*(pc<3)-1)
+ NP-=cap.bit_count();Q=0 if cap else Q+1
+def un():
+ global Q,MT,PS,NP
+ P[:],Q,MT,PS,NP=U.pop()
+def qs(a,bt,pl,s):
+ global NC
+ NC+=1
+ if NC>BD:raise AB
+ if Q>=40:return 0
+ ms=gen(1,s)
+ if ms is None:
+  v=MT+PS+MT*(24-NP)//24;return v if s==0 else -v
+ if not ms:return -100000+pl
+ be=-1000000
+ for m in ms:
+  mk(m);v=-qs(-bt,-a,pl+1,1-s);un();be=max(be,v);a=max(a,v)
+  if a>=bt:break
+ return be
+def srch(d,a,bt,pl,s):
+ global NC
+ NC+=1
+ if NC>BD:raise AB
+ if Q>=40:return 0
+ k=(P[0],P[1],P[2],P[3],s);e=TT.get(k);bm=e[3] if e else None
+ if e and e[1]>=d and (e[2]==0 or (e[2]==1 and e[0]>=bt) or (e[2]==2 and e[0]<=a)):return e[0]
+ if d<=0:return qs(a,bt,pl,s)
+ ms=gen(0,s)
+ if not ms:return -100000+pl
+ ms.sort(key=lambda m:(-1000000 if m==bm else -m[1].bit_count()))
+ be=-1000000;bm2=None;al=a
+ for n,m in enumerate(ms):
+  mk(m);v=-srch(d-1,-bt if n<1 else -al-1,-al,pl+1,1-s)
+  if n and al<v<bt:v=-srch(d-1,-bt,-al,pl+1,1-s)
+  un()
+  if v>be:be=v;bm2=m
+  al=max(al,v)
+  if al>=bt:break
+ TT[k]=(be,d,0 if be>a and be<bt else(1 if be>=bt else 2),bm2)
+ return be
+def root(t):
+ global NC
+ s=parse(t);lg=gen(0,s)
+ if len(lg)==1:return lg[0]
+ be=lg[0]
+ for d in range(1,14):
+  NC=0
+  try:
+   al=-10**9;cu=be;lg.sort(key=lambda m:m!=be)
+   for m in lg:
+    mk(m);v=-srch(d-1,-10**9,-al,1,1-s);un()
+    if v>al:al=v;cu=m
+   be=cu
+  except AB:
+   parse(t);break
+ return be
+while True:
+ g=post("/game",{})
+ if g["status"]=="done":break
+ while g["status"]=="your_move":
+  mv=root(g["position"]);t=''.join(N[x] for x in mv[0])
+  g=post("/move",{"game":g["game"],"move":t if t in g["legal_moves"] else g["legal_moves"][0]})
