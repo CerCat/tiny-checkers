@@ -6,11 +6,8 @@ MP="ENJNFFFEGKKKJMMILPPPQTTPUVVVFFFE"
 KP="@FICFLICFLOILROIIORLIOLFCILFCIF@"
 FA=0x0101010101010101;FH=0x8080808080808080;DA=0xAA55AA55AA55AA55
 DM=((7,~FA),(9,~FH),(-7,~FH),(-9,~FA))
-B2I=[-1]*64
-for i in range(32):
- r=i//4;c=(i%4)*2+(r&1);B2I[r*8+c]=i
 P=[0,0,0,0];Q=0;U=[];TT={};NC=0;BD=20000
-MT=0;PS=0;NP=0;B=0
+MT=0;PS=0;NP=0
 class AB(Exception):pass
 def post(p,y):
  q=u.Request(E+p,data=json.dumps(y).encode())
@@ -25,14 +22,14 @@ def parse(t):
   if p:
    P[p-1]|=1<<(i*2+(i//4&1));NP+=1
    sg=2*(p<3)-1;MT+=sg*(100+75*(p%2==0));PS+=sg*pv(p,i)
- s=0 if b=='b' else 1;Q=int(c);return s
+ s=b!='b';Q=int(c);return s
 def jm(p,em,ek,ey,pa,cap,out,kg,s,fb,pc):
  f=False
  ds=DM if kg else (DM[:2] if s==0 else DM[2:])
  for d,mk in ds:
   mid=sh(p&mk,d)&(em|ek);land=sh(mid&mk,d)&ey if mid else 0
   if not land:continue
-  f=True;li=land.bit_length()-1;pa.append(B2I[li])
+  f=True;li=land.bit_length()-1;pa.append(li>>1)
   if (not kg) and (land&(255<<56*(1-s))):out.append((tuple(pa),cap|mid,True,fb,land,pc))
   else:jm(land,em&~mid,ek&~mid,(ey|p|mid)&~land,pa,cap|mid,out,kg,s,fb,pc)
   pa.pop()
@@ -45,7 +42,7 @@ def gen(x,s):
   md=sh(pcs&mk,d)&(em|ek);ld=sh(md&mk,d)&ey;jp|=sh(ld,-2*d)&pcs
  while jp:
   p=jp&-jp;jp^=p;k=bool(p&kg)
-  jm(p,em,ek,ey,[B2I[p.bit_length()-1]],0,out,k,s,p,2*s+1+k)
+  jm(p,em,ek,ey,[p.bit_length()-1>>1],0,out,k,s,p,2*s+1+k)
  if out:return out
  for j,(d,mk) in enumerate(DM):
   pc2=men|kg if (j<2)==(s==0) else kg
@@ -53,7 +50,7 @@ def gen(x,s):
   if x and ds:return None
   while ds and not x:
    t=ds&-ds;ds^=t;f=sh(t,-d);mn=bool(f&men)
-   out.append(((B2I[f.bit_length()-1],B2I[t.bit_length()-1]),0,mn and bool(t&(255<<56*(1-s))),f,t,2*s+2-mn))
+   out.append(((f.bit_length()-1>>1,t.bit_length()-1>>1),0,mn and bool(t&(255<<56*(1-s))),f,t,2*s+2-mn))
  return out if x==0 else []
 def mk(m):
  global Q,MT,PS,NP
@@ -63,7 +60,7 @@ def mk(m):
  while c:
   cb=c&-c;c^=cb;ci=cb.bit_length()-1
   vp=e0+1+((P[e0+1]>>ci)&1);P[vp-1]^=cb
-  sg=2*(vp>2)-1;MT+=sg*(100+75*(vp%2==0));PS+=sg*pv(vp,B2I[ci])
+  sg=2*(vp>2)-1;MT+=sg*(100+75*(vp%2==0));PS+=sg*pv(vp,ci>>1)
  npc=pc+1 if cr else pc;P[npc-1]|=tb
  d=pv(npc,pa[-1])-pv(pc,pa[0]);PS+=d*(2*(pc<3)-1)
  MT+=cr*75*(2*(pc<3)-1)

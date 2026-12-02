@@ -4,19 +4,18 @@
 
 # Tiny Checkers Engine (4 KB)
 
-A strong English draughts (checkers) engine in 4,081 bytes of Python 3.13
+A strong English draughts (checkers) engine in 3,990 bytes of Python 3.13
 stdlib-only code, built for the [make.fun bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 "The strongest checkers engine in 4 KB of Python".
 
 - Bitboard board (64-bit Python ints), PVS with iterative deepening (13 plies)
 - Fixed node budget per move (20,000 nodes) — deterministic, no clock
 - Capture-only quiescence search, incremental Zobrist transposition table
-- Move ordering: TT move, MVV-LVA captures, history heuristic
+- Move ordering: TT move first, then captures by count
 - Eval: material (man 100, king 175) + piece-square table + trade term
 
-Local tests: beats random 10-0, beats depth-2 10-0, ~1310 Elo
-estimated against the house ladder. Full 24-game trial fits the 360 s
-clock (~300 s used).
+Local tests: beats random 10-0, beats depth-2 10-0, ~1350 Elo
+estimated against the house ladder.
 
 ## Usage
 
